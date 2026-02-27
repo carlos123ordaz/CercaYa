@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "CercaYa",
+    "slug": "cercaya",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAI4wxGabETICPQ6rmWft48nCg3i09efcY"
+        }
+      },
+      "package": "com.cercaya.app",
+      "versionCode": 3
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "499b0896-b3da-4020-b491-e35a389fcbbb"
+      }
+    },
+    "owner": "victorherrera"
+  },
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-7986550598269480~7377300632"
+  }
+}
